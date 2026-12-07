@@ -10,7 +10,14 @@ public class NumberProgram {
         System.out.println("Result: " + result);
     }
 
+    /**
+     * Calculates the sum of all integers in the array.
+     */
     public static int findResult(int[] values) {
-        return 0;
+        int sum = 0;
+        for (int value : values) {
+            sum += value;
+        }
+        return sum;
     }
 }
