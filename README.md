@@ -25,19 +25,20 @@ Commit message:
 
 ---
 
-## Iteration 2
+# Iteration 2
 
-What changed:
--
+## What changed:
+- The method now finds the largest value instead of the sum. It starts with the first element and loops through the rest, updating the largest value whenever it finds a bigger one. I renamed the AI's method from findLargest to findResult to match the tests.
 
-What improved:
--
 
-What still failed and why:
--
+## What improved:
+- 6 of 7 tests now pass, up from 1 in Iteration 1: typical array, largest at start, largest at end, all negative, single element and duplicates. Starting from values[0] instead of 0 means arrays of all negative numbers work correctly.
 
-Commit message:
--
+## What still failed and why:
+- testEmptyArray failed with ArrayIndexOutOfBoundsException. The code reads values[0] before checking whether the array has any elements, and an empty array has no index 0. The prompt never mentioned empty arrays, so the AI didn't handle them.
+
+## Commit message:
+- Iteration 2: largest value implementation
 
 ---
 
